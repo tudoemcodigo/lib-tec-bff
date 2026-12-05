@@ -16,7 +16,7 @@
 
   <!-- Terceiros -->
   <ItemGroup>
-    <PackageVersion Include="TUnit" Version="1.83.0" />
+    <PackageVersion Include="TUnit" Version="1.87.12" />
     <PackageVersion Include="Yarp.ReverseProxy" Version="2.3.0" />
   </ItemGroup>
 
